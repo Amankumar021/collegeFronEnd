@@ -1,0 +1,69 @@
+*{
+    padding: 0px;
+    margin: 0;
+    font-family: sans-serif;
+
+}
+body{
+    height: 100vh;
+    width: 100%;
+    display: block;
+    justify-content: center;
+}
+
+.nav{
+    padding: 3px;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+}
+.nav .logo {
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav .logo img{
+    height: 80px;
+    width: 80px;
+    border-radius: 6px;
+    background-color: #fff;
+}
+.nav .name {
+    padding: 5px;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav .name .colname{
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    height: 100vh;
+    /* margin-top: 100px; */
+
+}
+
+.container .heading{
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    background-color: brown;;
+}
+.container .heading a{
+    list-style: none;
+}
+
+.container .college_Photo img{
+    width: 100%;
+    height: 26em;
+
+}

@@ -9,9 +9,6 @@ const mypromiseZ = new Promise((resolve, reject)=>{
     }
 })
 
-
-
-
 async function orderconfirmation() {
     try{
 
@@ -31,13 +28,11 @@ async function orderconfirmation() {
     });
     const ordermsg = await mypromise;
     console.log(ordermsg);
-}
+    }
 }catch(data){
         console.log(data);
-        
     }finally{
         console.log("order will arrive shortly");
-        
         setTimeout(() => {
             console.log("order be delivered");
             

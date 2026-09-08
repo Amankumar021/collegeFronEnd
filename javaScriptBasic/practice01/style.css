@@ -1,0 +1,52 @@
+*{
+    background-color: #414141;
+    color: white;
+    margin: 0;
+    padding: 5px;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    height: 100vh;
+}
+
+nav{
+    display: flex;
+    justify-content:space-between ;
+    align-items: center;
+    width: 100%;
+    height: auto;
+}
+
+nav ul{
+    display: flex;
+}
+
+nav .mid{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+nav .right-side .icon{
+    height: 40px;
+    width: 40px;
+    border: 2px solid black;
+    border-radius: 50%;
+    background-image: url('./wallpaperflare.com_wallpaper\ \(3\).jpg');
+    background-size: contain;
+}
+nav .right-side .icon img{
+    height: 150px;
+    width: 150px; 
+}
+
+.ad .prod{
+    width: 100%;
+    background-image: url(./wallpaperflare.com_wallpaper\ \(3\).jpg);
+    background-size: cover;
+    height: 500px;
+}
+
+
+    
